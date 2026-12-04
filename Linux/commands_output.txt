@@ -1,0 +1,24 @@
+=== Current directory ===
+/Users/mukta/Downloads/DeveloperPortfolio 5
+
+=== Files in repository root ===
+total 56
+drwxr-xr-x@ 13 mukta  staff   416 Dec  4 20:29 .
+drwx------+ 47 mukta  staff  1504 Dec  4 20:27 ..
+-rw-r--r--@  1 mukta  staff  6148 Dec  4 20:29 .DS_Store
+-rw-r--r--@  1 mukta  staff    41 Dec  4 14:26 .gitignore
+drwxr-xr-x@  6 mukta  staff   192 Dec  4 20:05 API
+drwxr-xr-x@  7 mukta  staff   224 Dec  4 20:04 Linux
+-rw-r--r--@  1 mukta  staff  2286 Dec  4 20:07 Linux_backup_20261204_200708.tar.gz
+-rw-r--r--@  1 mukta  staff  2286 Dec  4 20:08 Linux_backup_20261204_200851.tar.gz
+drwxr-xr-x@  8 mukta  staff   256 Dec  4 20:29 Portfolio
+-rw-r--r--@  1 mukta  staff  1340 Dec  4 14:26 README.md
+drwxr-xr-x@  3 mukta  staff    96 Dec  4 19:58 Screenshots
+drwxr-xr-x@  6 mukta  staff   192 Dec  4 19:58 ShellScripts
+-rw-r--r--@  1 mukta  staff    17 Dec  4 14:26 requirements.txt
+
+=== User ===
+mukta
+
+=== Date ===
+Fri Dec  4 20:36:32 IST 2026

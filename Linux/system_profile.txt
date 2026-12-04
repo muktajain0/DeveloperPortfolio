@@ -1,0 +1,6 @@
+=== System information ===
+Darwin muktas-MacBook-Air.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:48:06 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8142 arm64
+
+=== Disk usage ===
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi    54Gi   382Gi    13%    507k  4.0G    0%   /System/Volumes/Data

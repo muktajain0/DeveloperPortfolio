@@ -1,0 +1,7 @@
+{
+    "id": 1,
+    "name": "Example User",
+    "username": "example",
+    "email": "example@example.com",
+    "_note": "Illustrative sample only. Run api.py to fetch a current response.json."
+}
