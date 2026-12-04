@@ -1,0 +1,24 @@
+================================
+SYSTEM INFORMATION REPORT
+Name: Mukta Jain
+Roll Number: Add your roll number
+Date: Fri Dec  4 22:41:14 IST 2026
+================================
+Operating System:
+Darwin muktas-MacBook-Air.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:48:06 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8142 arm64
+
+CPU Information:
+Apple M5
+CPU Cores: 10
+
+RAM Information:
+Total RAM:
+16.00 GB
+
+Top 3 CPU Processes:
+mukta             3688   5.1  1.4 563025088 227632   ??  Ss    1:13PM   6:12.07 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+mukta             1722   4.4  1.4 563160576 226896   ??  Ss   12:42PM   6:47.14 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+root               384   2.9  0.1 488873488  18080   ??  Ss   12:13PM   0:01.92 /usr/libexec/xprotectd
+mukta             4655   2.3  2.3 2006957904 383840   ??  S     7:59PM   4:04.16 /Users/mukta/Desktop/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/Users/mukta/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Users/mukta/Desktop/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --disable-blink-features=FontMatchingCTMigration, --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=17 --time-ticks-at-unix-epoch=-1796366688999001 --launch-time-ticks=9195194269 --shared-files --field-trial-handle=1718379636,r,12307227468213203923,14359439073883665747,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,3708905602359309130,17059072483662447708,4 --trace-process-track-uuid=3190709002241582927 --vscode-window-config=vscode:53d4bde6-c6df-44bb-b6e8-5717154515f9 --seatbelt-client=47
+
+System information report completed successfully.
