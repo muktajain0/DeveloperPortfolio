@@ -1,38 +1,41 @@
 # Beginner Developer Ecosystem Portfolio
 
-A semester portfolio showing beginner-level work in Linux, Bash scripting, APIs, and personal career development.
+A semester project demonstrating beginner-level skills in Linux commands, Bash scripting, APIs, Git, GitHub and web development.
 
-## Repository structure
-- `Linux/` — command reference and system documentation
-- `ShellScripts/` — beginner Bash automation scripts
-- `API/` — Python example that fetches a public sample API and saves JSON
-- `Portfolio/` — resume template, learning roadmap, and profile guide
-- `Screenshots/` — add your own screenshots as evidence
+## Project Structure
 
-## Setup
-1. Open this folder in VS Code.
-2. Read each section's README.
-3. Run the scripts yourself and save screenshots in `Screenshots/`.
-4. Replace all `[YOUR ...]` placeholders with your own details.
-5. Do not present sample outputs as screenshots or work you did not perform.
+- Linux: System information and command outputs.
+- ShellScripts: System information and backup scripts.
+- API: GitHub and JSONPlaceholder API data.
+- Portfolio: Resume and learning roadmap.
+- Screenshots: Evidence of project execution.
+- index.html: Personal portfolio website.
 
-## API setup
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python API/api.py
-```
+## Technologies Used
 
-## Run Bash scripts
-```bash
-bash ShellScripts/calculator.sh
-bash ShellScripts/system_info.sh
-bash ShellScripts/backup.sh
-```
+Python, Bash, Linux/Unix commands, Git, GitHub, REST APIs, JSON, jq, HTML and CSS.
 
-## Linux evidence
-Run `bash Linux/collect_evidence.sh` from the repository root. Review the generated files before committing.
+## How to Run
 
-## Personalize
-Update `Portfolio/Resume_Template.md` and `Portfolio/LearningRoadmap.md`. Add your own LinkedIn/profile screenshot only if you are comfortable sharing it publicly.
+Run the system information script:
+
+    bash ShellScripts/sysinfo.sh
+
+Run the backup script:
+
+    bash ShellScripts/backup.sh Linux
+
+View the website by opening index.html in a browser.
+
+## API
+
+GitHub API: https://api.github.com/users/muktajain0
+
+JSONPlaceholder: https://jsonplaceholder.typicode.com/posts
+
+## Author
+
+Mukta Jain  
+B.Tech CSE, K.R. Mangalam University
+
+GitHub: https://github.com/muktajain0
